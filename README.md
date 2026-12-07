@@ -4,7 +4,7 @@ Ontrace SDK provides a set of screens and functionalities that enable applicatio
 
 ## Installation
 
-### Initialize the Library: In order to be able to use the library our sales team will provide an API KEY. 
+Our sales team provides a **client id** and **client secret**. Pass both into `IdentificationFlow.startFlowNative`. Do not commit them. An API key is not accepted on the token call. 
 
 ### Swift Package Manager
 
@@ -111,23 +111,23 @@ struct ContentView: View {
 The SDK is made to build together with the client app for both physical devices and simulators but the user is able to complete the flow only on a real device due to hardware limitations for camera usage. NFC chip reading (when configured) also requires a physical device with NFC; it is not available in the simulator. 
 ### Results
 
-The `onMessage` callback will be called every time there is a new state to transition to represented by a screen.
+The `onMessage` callback is called on each flow state transition.
 
-There are two scenarios for completing the flow and getting a callback from `onCompleteResult` :
+`onCompleteResult` is called when the flow ends, with an `OntraceCompletionResult`:
 
-Scenario 1: The user cancels the process on the landing page or the second page (Terms and Conditions).
-Scenario 2: The user successfully completes the entire flow.
+- `requestId` is the order id for this session. Use it as `orderId` on the token and result calls.
+- `identificationResult` is `success`, `failure`, or `cancel`.
 
-The order ID is visible to the integrating app. `onCompleteResult` receives an `OntraceCompletionResult`, and its public `requestId` is that order ID. Use `requestId` as `orderId` on the token and result calls below.
+The user can cancel on the landing page or on Terms and Conditions, or they can finish the full flow.
 
-Fetching the result takes two calls. Replace `YOUR_ORDER_ID`, `YOUR_CLIENT_ID`, and `YOUR_CLIENT_SECRET` with the values for the session. The first response includes `access_token`. Send that value as `YOUR_ACCESS_TOKEN` on the second call.
+`onCompleteResult` does not include the verification verdict. Load it with the same client id and client secret, using `requestId` as `orderId`. The production base URL is `https://eu-api.ontrace.online/api/v2/`. The example `ResultRepository` calls that host.
 
-The example app does this in `ResultRepository`, using `Secrets.clientId` and `Secrets.clientSecret`.
+**1. Mint a client token**
 
-**1. Request an access token**
+`POST {baseUrl}token/client`
 
 ```bash
-curl --location 'https://eu-apistg-ontrace.qoobiss.com/api/v2/token/client' \
+curl --location 'https://eu-api.ontrace.online/api/v2/token/client' \
 --header 'Content-Type: application/json' \
 --data '{
     "clientId": "YOUR_CLIENT_ID",
@@ -136,16 +136,30 @@ curl --location 'https://eu-apistg-ontrace.qoobiss.com/api/v2/token/client' \
 }'
 ```
 
+The response contains `access_token`. An API key is not accepted on this call.
+
 **2. Fetch the result**
 
+`GET {baseUrl}validation/identity/result?orderId={requestId}`
+
 ```bash
-curl --location 'https://eu-apistg-ontrace.qoobiss.com/api/v2/validation/identity/result?orderId=YOUR_ORDER_ID' \
+curl --location 'https://eu-api.ontrace.online/api/v2/validation/identity/result?orderId=YOUR_ORDER_ID' \
 --header 'Authorization: Bearer YOUR_ACCESS_TOKEN'
 ```
 
+Poll about every 2 seconds while `order.status` is `Running` or `NotStarted`. Stop when it is `Processed` or `Incomplete`. The example does this in `ResultViewModel`.
+
+The body is report v2.1. It is either JSON, when the payload starts with `{`, or Base64 of an AES-CBC ciphertext. Keys may be camelCase or PascalCase.
+
+Use these fields:
+
+- `order.status` — processing state
+- `outcome.overall` and `outcome.document` — the verdict
+- `checks`, `subject`, `document`, `risk`, and `artifacts` — details and capture snapshots (`idFront`, `idBack`, `selfie`, `documentPortrait`)
+
 ### Decrypting the result
 
-The `identity/result` body is Base64 text. Read it as text, then:
+When the body is Base64 ciphertext, read it as text, then:
 
 1. Base64-decode the body.
 2. The first 16 bytes are the IV. The rest is the ciphertext.
