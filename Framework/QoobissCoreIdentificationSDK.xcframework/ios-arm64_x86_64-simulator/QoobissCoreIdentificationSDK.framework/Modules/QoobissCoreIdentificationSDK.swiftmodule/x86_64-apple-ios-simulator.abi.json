@@ -22015,6 +22015,13 @@
       "value": "\" \""
     },
     {
+      "filePath": "\/Users\/vladbuhaescu\/Documents\/Developement\/qoobiss-sdk\/QoobissCoreIdentificationSDK\/QoobissCoreIdentificationSDK\/Prelude\/String+Extensions.swift",
+      "kind": "StringLiteral",
+      "offset": 2716,
+      "length": 3,
+      "value": "\" \""
+    },
+    {
       "filePath": "\/Users\/vladbuhaescu\/Documents\/Developement\/qoobiss-sdk\/QoobissCoreIdentificationSDK\/QoobissCoreIdentificationSDK\/Steps\/Landing\/LandingPageViewModel.swift",
       "kind": "BooleanLiteral",
       "offset": 883,
@@ -22660,8 +22667,22 @@
     },
     {
       "filePath": "\/Users\/vladbuhaescu\/Documents\/Developement\/qoobiss-sdk\/QoobissCoreIdentificationSDK\/QoobissCoreIdentificationSDK\/Steps\/NFC\/NFCViewModel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4206,
+      "length": 11,
+      "value": "600000000"
+    },
+    {
+      "filePath": "\/Users\/vladbuhaescu\/Documents\/Developement\/qoobiss-sdk\/QoobissCoreIdentificationSDK\/QoobissCoreIdentificationSDK\/Steps\/NFC\/NFCViewModel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4374,
+      "length": 11,
+      "value": "800000000"
+    },
+    {
+      "filePath": "\/Users\/vladbuhaescu\/Documents\/Developement\/qoobiss-sdk\/QoobissCoreIdentificationSDK\/QoobissCoreIdentificationSDK\/Steps\/NFC\/NFCViewModel.swift",
       "kind": "BooleanLiteral",
-      "offset": 11481,
+      "offset": 13208,
       "length": 5,
       "value": "false"
     },
@@ -22696,7 +22717,7 @@
     {
       "filePath": "\/Users\/vladbuhaescu\/Documents\/Developement\/qoobiss-sdk\/QoobissCoreIdentificationSDK\/QoobissCoreIdentificationSDK\/Steps\/NFC\/Domain\/FullSDKNfcHandoff.swift",
       "kind": "BooleanLiteral",
-      "offset": 1028,
+      "offset": 1054,
       "length": 5,
       "value": "false"
     },
@@ -22766,7 +22787,21 @@
     {
       "filePath": "\/Users\/vladbuhaescu\/Documents\/Developement\/qoobiss-sdk\/QoobissCoreIdentificationSDK\/QoobissCoreIdentificationSDK\/Steps\/NFC\/View\/NFCView.swift",
       "kind": "BooleanLiteral",
-      "offset": 768,
+      "offset": 619,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/vladbuhaescu\/Documents\/Developement\/qoobiss-sdk\/QoobissCoreIdentificationSDK\/QoobissCoreIdentificationSDK\/Steps\/NFC\/View\/NFCView.swift",
+      "kind": "BooleanLiteral",
+      "offset": 744,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/vladbuhaescu\/Documents\/Developement\/qoobiss-sdk\/QoobissCoreIdentificationSDK\/QoobissCoreIdentificationSDK\/Steps\/NFC\/View\/NFCView.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1096,
       "length": 5,
       "value": "false"
     },
@@ -22780,7 +22815,14 @@
     {
       "filePath": "\/Users\/vladbuhaescu\/Documents\/Developement\/qoobiss-sdk\/QoobissCoreIdentificationSDK\/QoobissCoreIdentificationSDK\/Steps\/NFC\/View\/NFCReadStepViews.swift",
       "kind": "BooleanLiteral",
-      "offset": 12782,
+      "offset": 7656,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/vladbuhaescu\/Documents\/Developement\/qoobiss-sdk\/QoobissCoreIdentificationSDK\/QoobissCoreIdentificationSDK\/Steps\/NFC\/View\/NFCReadStepViews.swift",
+      "kind": "BooleanLiteral",
+      "offset": 12770,
       "length": 4,
       "value": "true"
     },
@@ -22892,14 +22934,14 @@
     {
       "filePath": "\/Users\/vladbuhaescu\/Documents\/Developement\/qoobiss-sdk\/QoobissCoreIdentificationSDK\/QoobissCoreIdentificationSDK\/Steps\/NFC\/EIDDemoSimulation.swift",
       "kind": "StringLiteral",
-      "offset": 189,
+      "offset": 213,
       "length": 8,
       "value": "\"123456\""
     },
     {
       "filePath": "\/Users\/vladbuhaescu\/Documents\/Developement\/qoobiss-sdk\/QoobissCoreIdentificationSDK\/QoobissCoreIdentificationSDK\/Steps\/NFC\/EIDDemoSimulation.swift",
       "kind": "StringLiteral",
-      "offset": 230,
+      "offset": 254,
       "length": 6,
       "value": "\"0000\""
     },
@@ -25979,7 +26021,7 @@
     {
       "filePath": "\/Users\/vladbuhaescu\/Documents\/Developement\/qoobiss-sdk\/QoobissCoreIdentificationSDK\/QoobissCoreIdentificationSDK\/Design\/Molecules\/IdentificationPhoneNumberField.swift",
       "kind": "IntegerLiteral",
-      "offset": 2910,
+      "offset": 2840,
       "length": 2,
       "value": "20"
     },
@@ -26833,35 +26875,35 @@
     {
       "filePath": "\/Users\/vladbuhaescu\/Documents\/Developement\/qoobiss-sdk\/QoobissCoreIdentificationSDK\/QoobissCoreIdentificationSDK\/Design\/Molecules\/LottieView.swift",
       "kind": "StringLiteral",
-      "offset": 613,
+      "offset": 668,
       "length": 20,
       "value": "\"15_nfc_id_tutorial\""
     },
     {
       "filePath": "\/Users\/vladbuhaescu\/Documents\/Developement\/qoobiss-sdk\/QoobissCoreIdentificationSDK\/QoobissCoreIdentificationSDK\/Design\/Molecules\/LottieView.swift",
       "kind": "StringLiteral",
-      "offset": 665,
+      "offset": 775,
       "length": 26,
       "value": "\"16_nfc_passport_tutorial\""
     },
     {
       "filePath": "\/Users\/vladbuhaescu\/Documents\/Developement\/qoobiss-sdk\/QoobissCoreIdentificationSDK\/QoobissCoreIdentificationSDK\/Design\/Molecules\/LottieView.swift",
       "kind": "StringLiteral",
-      "offset": 783,
+      "offset": 897,
       "length": 21,
       "value": "\"17_nfc_id_card_scan\""
     },
     {
       "filePath": "\/Users\/vladbuhaescu\/Documents\/Developement\/qoobiss-sdk\/QoobissCoreIdentificationSDK\/QoobissCoreIdentificationSDK\/Design\/Molecules\/LottieView.swift",
       "kind": "FloatLiteral",
-      "offset": 1179,
+      "offset": 1293,
       "length": 3,
       "value": "1.0"
     },
     {
       "filePath": "\/Users\/vladbuhaescu\/Documents\/Developement\/qoobiss-sdk\/QoobissCoreIdentificationSDK\/QoobissCoreIdentificationSDK\/Design\/Molecules\/LottieView.swift",
       "kind": "Array",
-      "offset": 3300,
+      "offset": 3414,
       "length": 2,
       "value": "[]"
     },
@@ -29605,14 +29647,14 @@
     {
       "filePath": "\/Users\/vladbuhaescu\/Documents\/Developement\/qoobiss-sdk\/QoobissCoreIdentificationSDK\/QoobissCoreIdentificationSDK\/Networking\/Repository\/Model\/EidModels.swift",
       "kind": "StringLiteral",
-      "offset": 2256,
+      "offset": 4267,
       "length": 8,
       "value": "\"return\""
     },
     {
       "filePath": "\/Users\/vladbuhaescu\/Documents\/Developement\/qoobiss-sdk\/QoobissCoreIdentificationSDK\/QoobissCoreIdentificationSDK\/Networking\/Repository\/Model\/EidModels.swift",
       "kind": "StringLiteral",
-      "offset": 4195,
+      "offset": 6330,
       "length": 8,
       "value": "\"return\""
     },

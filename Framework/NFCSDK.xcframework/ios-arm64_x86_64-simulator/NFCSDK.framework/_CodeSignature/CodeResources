@@ -14,15 +14,15 @@
 		</data>
 		<key>Modules/NFCSDK.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo</key>
 		<data>
-		SJ3dH2cMgzDaT8D6jzF2cDhic9M=
+		0ZQQe8aZ+C8koM+pKOr2NtktBCI=
 		</data>
 		<key>Modules/NFCSDK.swiftmodule/Project/x86_64-apple-ios-simulator.swiftsourceinfo</key>
 		<data>
-		cwEG8/6yyBsJUhMkZxMeAkR9zks=
+		IIv4YsZSfsUnYubLdDU8P+qmz4E=
 		</data>
 		<key>Modules/NFCSDK.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		iyYoguvqt7Vsig6XDX1sk0jve04=
+		f7onAGHIrnVW3ZtdWY/7/m+wyM0=
 		</data>
 		<key>Modules/NFCSDK.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -38,11 +38,11 @@
 		</data>
 		<key>Modules/NFCSDK.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		Ijp8sHgLB71sffy1XXI+ODYb3J0=
+		Lp/GXHHXI3sP2sP3FgBqKwSiNqc=
 		</data>
 		<key>Modules/NFCSDK.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		iyYoguvqt7Vsig6XDX1sk0jve04=
+		f7onAGHIrnVW3ZtdWY/7/m+wyM0=
 		</data>
 		<key>Modules/NFCSDK.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -58,7 +58,7 @@
 		</data>
 		<key>Modules/NFCSDK.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		NbrrhYx3+OmhPRu+EjBwHcn8ogU=
+		p6GOkXMcfuBbjCYsdlUswcL1PLw=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -78,21 +78,21 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			x4L2S5ssdqtsbZIgF9U8cveML6G5GtxerBSdMJmjKaE=
+			k6zyUjVPRs1DHuLS9m9Etpve7u21+KXXO7oD+n6gcuI=
 			</data>
 		</dict>
 		<key>Modules/NFCSDK.swiftmodule/Project/x86_64-apple-ios-simulator.swiftsourceinfo</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			TsrKCNSjm4psUmCBGAGqnSH7BxBsB2me+EEXu4OGkrk=
+			gWU1w/GmAQ0Y2fOZXo63zukmp13YPMn3QzsrTfN3QPM=
 			</data>
 		</dict>
 		<key>Modules/NFCSDK.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			GSXVygHM6sIf2OubsU2DQcIRJH1D8j3NmB5hYFfi/8Q=
+			nUZjyo90twQF7a6ZmnwUZSJEhKejpnk/cRAnmZRCWWw=
 			</data>
 		</dict>
 		<key>Modules/NFCSDK.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
@@ -120,14 +120,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			lLU6p+E35aMtUB65sp4rvdvi+c6PwZ0s3Y04Caa9760=
+			lZcyR+hcVqlVLYcQgvDcXHfbNziQJakuS11ykqrMt9s=
 			</data>
 		</dict>
 		<key>Modules/NFCSDK.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			GSXVygHM6sIf2OubsU2DQcIRJH1D8j3NmB5hYFfi/8Q=
+			nUZjyo90twQF7a6ZmnwUZSJEhKejpnk/cRAnmZRCWWw=
 			</data>
 		</dict>
 		<key>Modules/NFCSDK.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
@@ -155,7 +155,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			jGwGdG1HeZd0aywjY45j7foWrvDBJZ3yjW0Yhh9l63o=
+			qvnNrYja5+OJaQ65vQfc2PbdKWf1du4pfwaNepZ5dmU=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

@@ -26444,21 +26444,21 @@
     {
       "filePath": "\/Users\/vladbuhaescu\/Documents\/Developement\/qoobiss-sdk\/QoobissCoreIdentificationSDK\/NFCSDK\/NFCPassportReader\/TagReader.swift",
       "kind": "BooleanLiteral",
-      "offset": 20924,
+      "offset": 21488,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/vladbuhaescu\/Documents\/Developement\/qoobiss-sdk\/QoobissCoreIdentificationSDK\/NFCSDK\/NFCPassportReader\/TagReader.swift",
       "kind": "IntegerLiteral",
-      "offset": 30002,
+      "offset": 30566,
       "length": 4,
       "value": "0xC3"
     },
     {
       "filePath": "\/Users\/vladbuhaescu\/Documents\/Developement\/qoobiss-sdk\/QoobissCoreIdentificationSDK\/NFCSDK\/NFCPassportReader\/TagReader.swift",
       "kind": "IntegerLiteral",
-      "offset": 30064,
+      "offset": 30628,
       "length": 4,
       "value": "0x03"
     },

@@ -98,7 +98,7 @@
 		</data>
 		<key>Modules/QoobissCoreIdentificationSDK.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		jHbz7eBAS/eaRA1tWQ3dCncc54w=
+		qI87KaW3mnJEi2/f68zDVu9Wvwc=
 		</data>
 		<key>Modules/QoobissCoreIdentificationSDK.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -106,7 +106,7 @@
 		</data>
 		<key>Modules/QoobissCoreIdentificationSDK.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		GFcCA6WL8x9dG2qd6WbvXVCZnNQ=
+		TuYH+5ZgeVuNJPJMj0DLRJSNL/U=
 		</data>
 		<key>Modules/QoobissCoreIdentificationSDK.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
@@ -114,11 +114,11 @@
 		</data>
 		<key>Modules/QoobissCoreIdentificationSDK.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		BrnwxPvLzjO8VGkafAd4MC6ddvk=
+		yMx3bqkBW9a/pg5X9/PLnp8ulRI=
 		</data>
 		<key>Modules/QoobissCoreIdentificationSDK.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		jHbz7eBAS/eaRA1tWQ3dCncc54w=
+		qI87KaW3mnJEi2/f68zDVu9Wvwc=
 		</data>
 		<key>Modules/QoobissCoreIdentificationSDK.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -126,7 +126,7 @@
 		</data>
 		<key>Modules/QoobissCoreIdentificationSDK.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		NmbGFQD3YrBDUTXI4neNXpYRd30=
+		RuA3fi+WD3Ivs0v6to2iDugKy/c=
 		</data>
 		<key>Modules/QoobissCoreIdentificationSDK.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
@@ -134,7 +134,7 @@
 		</data>
 		<key>Modules/QoobissCoreIdentificationSDK.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		A6Kyu1fyuvuBnp+54hYOZZ7pjf0=
+		3du+nq8OIWfRFQxF6xuAs1wgx84=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -174,7 +174,7 @@
 		</data>
 		<key>Readme.md</key>
 		<data>
-		op8CVO7aAeJkhTL4hKbyWCP0mrc=
+		7ez9Xig/zqqK8WbV4LubtZ7/u1g=
 		</data>
 		<key>Roboto-VariableFont_wdth,wght.ttf</key>
 		<data>
@@ -377,7 +377,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			vJM+qUWvegpJLbP29FgpXDdJSUl42CnwByVyKYsY/uo=
+			VtAFTTu8u5/7aeDKiTD+W6AqXmOQTNbbtw8SiErfKN8=
 			</data>
 		</dict>
 		<key>Modules/QoobissCoreIdentificationSDK.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
@@ -391,7 +391,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			hQZyzLM3rQcJgyaFBdHGxwxv4Rw/y7MSiKRBKqaEzMg=
+			R91CA2Tpiq2PsDtuXa9uST+xCsaE0uLBZmnsMR7VZAo=
 			</data>
 		</dict>
 		<key>Modules/QoobissCoreIdentificationSDK.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
@@ -405,14 +405,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			lBUvzTPs6sbM1BHDmSorhMUIoPGMfw0MHNTPubNF+es=
+			3+Ik6GIPqxFwSpPb6y+Yvbm5B0ip9r7mJcykN4Gkt3Y=
 			</data>
 		</dict>
 		<key>Modules/QoobissCoreIdentificationSDK.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			vJM+qUWvegpJLbP29FgpXDdJSUl42CnwByVyKYsY/uo=
+			VtAFTTu8u5/7aeDKiTD+W6AqXmOQTNbbtw8SiErfKN8=
 			</data>
 		</dict>
 		<key>Modules/QoobissCoreIdentificationSDK.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
@@ -426,7 +426,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			puMUTEK5La3tONDaINT+xkTm5zj8Z8LqSsxAQacSXao=
+			M8AFKUyPUnxHl/azfwtHJcZED1oIvBByKRluxwaA8uc=
 			</data>
 		</dict>
 		<key>Modules/QoobissCoreIdentificationSDK.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
@@ -440,7 +440,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			OKU8+LZXWiaCIh6eHWufP6TK66si5eHnHVSOYs0QeQA=
+			v9cQM7MSC7fUrRxK+TggqraGfSdiTDlL9IV/ZSbhiHg=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
@@ -510,7 +510,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			zNWlIsOLZ90oUn589WSY3Kffa5HxflXPFpsjsl/ttxw=
+			HP/dj2ezd5yhgKR8nq2nRpUsXLMP2TEqQVK8Pvn/W4I=
 			</data>
 		</dict>
 		<key>Roboto-VariableFont_wdth,wght.ttf</key>
