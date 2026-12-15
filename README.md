@@ -8,7 +8,7 @@ Our sales team provides a **client id** and **client secret**. Pass both into `I
 
 ### Swift Package Manager
 
-The published version is the git tag `0.1.1`. The release branch `releases/release-0.1.1` is not the package version.
+The published version is the git tag `0.1.2`. The release branch `releases/release-0.1.2` is not the package version.
 
 In Xcode, choose File → Add Package Dependencies and enter:
 
@@ -17,7 +17,7 @@ In Xcode, choose File → Add Package Dependencies and enter:
 Select the `OntraceSDK` product. Or add this to your `Package.swift`:
 
 ```swift
-.package(url: "https://github.com/qoobiss-ro/ontrace-ios.git", from: "0.1.1")
+.package(url: "https://github.com/qoobiss-ro/ontrace-ios.git", from: "0.1.2")
 ```
 
 Then depend on the `OntraceSDK` product and `import OntraceSDK`.

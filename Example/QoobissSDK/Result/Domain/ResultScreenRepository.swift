@@ -102,11 +102,46 @@ class ResultRepository: ResultRepositoryProtocol {
             completion(.failure(ResultError(message: "Could not decrypt content")))
             return
         }
-        guard let response = try? JSONDecoder().decode(ValidationResponse.self, from: dataForJsonParsing) else {
+        let jsonData = normalizedResultJSON(dataForJsonParsing)
+        do {
+            let response = try JSONDecoder().decode(ValidationResponse.self, from: jsonData)
+            completion(.success(response))
+        } catch {
+            print("Result JSON decode failed: \(error)")
             completion(.failure(ResultError(message: "Could not do json parsing for content")))
-            return
         }
-        completion(.success(response))
+    }
+
+    /// In-progress results use PascalCase (`Report`, `Order`, `Id`, `Status`). The model uses camelCase.
+    /// Leave a legacy `ValidationData` body unchanged because its keys are not simple PascalCase.
+    private func normalizedResultJSON(_ data: Data) -> Data {
+        guard let object = try? JSONSerialization.jsonObject(with: data) as? [String: Any],
+              object["ValidationData"] == nil,
+              object["validationData"] == nil,
+              let normalized = normalizingJSONKeys(object) as? [String: Any],
+              let rewritten = try? JSONSerialization.data(withJSONObject: normalized) else {
+            return data
+        }
+        return rewritten
+    }
+
+    private func normalizingJSONKeys(_ value: Any) -> Any {
+        if let dictionary = value as? [String: Any] {
+            var normalized: [String: Any] = [:]
+            for (key, nested) in dictionary {
+                normalized[camelCasingFirstLetter(key)] = normalizingJSONKeys(nested)
+            }
+            return normalized
+        }
+        if let array = value as? [Any] {
+            return array.map(normalizingJSONKeys)
+        }
+        return value
+    }
+
+    private func camelCasingFirstLetter(_ key: String) -> String {
+        guard let first = key.utf8.first, (65...90).contains(first) else { return key }
+        return String(UnicodeScalar(first + 32)) + key.dropFirst()
     }
 }
 

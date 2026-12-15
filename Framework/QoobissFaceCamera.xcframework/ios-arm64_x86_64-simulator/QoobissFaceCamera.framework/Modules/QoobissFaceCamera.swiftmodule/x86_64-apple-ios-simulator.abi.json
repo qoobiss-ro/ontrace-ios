@@ -3812,14 +3812,14 @@
     {
       "filePath": "\/Users\/vladbuhaescu\/Documents\/Developement\/qoobiss-sdk\/QoobissCoreIdentificationSDK\/QoobissFaceCamera\/FaceCameraScreen.swift",
       "kind": "StringLiteral",
-      "offset": 4928,
+      "offset": 5194,
       "length": 31,
       "value": "\"com.qoobiss.face.capture-mode\""
     },
     {
       "filePath": "\/Users\/vladbuhaescu\/Documents\/Developement\/qoobiss-sdk\/QoobissCoreIdentificationSDK\/QoobissFaceCamera\/FaceCameraScreen.swift",
       "kind": "Array",
-      "offset": 25182,
+      "offset": 25315,
       "length": 2,
       "value": "[]"
     },
