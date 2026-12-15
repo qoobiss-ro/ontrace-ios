@@ -24,6 +24,7 @@
 		489A00812CF0B8E6007E7848 /* Roboto-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 489A00802CF0B8E6007E7848 /* Roboto-Regular.ttf */; };
 		489A00822CF0B8E6007E7848 /* Roboto-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 489A007F2CF0B8E6007E7848 /* Roboto-Bold.ttf */; };
 		607FACD61AFB9204008FA782 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 607FACD51AFB9204008FA782 /* AppDelegate.swift */; };
+		48A1C0022D8B2C7D00493F42 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 48A1C0012D8B2C7D00493F42 /* SceneDelegate.swift */; };
 		607FACD81AFB9204008FA782 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 607FACD71AFB9204008FA782 /* ViewController.swift */; };
 		607FACDB1AFB9204008FA782 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 607FACD91AFB9204008FA782 /* Main.storyboard */; };
 		607FACDD1AFB9204008FA782 /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 607FACDC1AFB9204008FA782 /* Images.xcassets */; };
@@ -63,6 +64,7 @@
 		607FACD01AFB9204008FA782 /* QoobissSDK_Example.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = QoobissSDK_Example.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		607FACD41AFB9204008FA782 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		607FACD51AFB9204008FA782 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		48A1C0012D8B2C7D00493F42 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
 		607FACD71AFB9204008FA782 /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
 		607FACDA1AFB9204008FA782 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
 		607FACDC1AFB9204008FA782 /* Images.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Images.xcassets; sourceTree = "<group>"; };
@@ -168,6 +170,7 @@
 			isa = PBXGroup;
 			children = (
 				607FACD51AFB9204008FA782 /* AppDelegate.swift */,
+				48A1C0012D8B2C7D00493F42 /* SceneDelegate.swift */,
 				607FACD71AFB9204008FA782 /* ViewController.swift */,
 				481950212D8B2C7D00493F42 /* Secrets.swift */,
 				481950202D8B286200493F42 /* MainContent */,
@@ -344,6 +347,7 @@
 				481950032D8AF25F00493F42 /* DecryptResponseUseCase.swift in Sources */,
 				607FACD81AFB9204008FA782 /* ViewController.swift in Sources */,
 				607FACD61AFB9204008FA782 /* AppDelegate.swift in Sources */,
+				48A1C0022D8B2C7D00493F42 /* SceneDelegate.swift in Sources */,
 				4855DD8B2CF489B300955416 /* ContentView.swift in Sources */,
 				4819501F2D8B23B100493F42 /* IdentificationModalView.swift in Sources */,
 			);
